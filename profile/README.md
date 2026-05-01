@@ -4,7 +4,7 @@
 
 **Add Nautical Charts to your Web App**. Vector Charts is the easiest way to add beautiful, informative vector nautical charts to your maritime-related product.
 
-We provide a managed API service which distributes nautical chart data using Mapbox Vector Tiles, the modern standard for map data.
+We provide a collection of APIs to display & query nautical chart data using Mapbox Vector Tiles, the modern standard for map data.
 
 Get started at https://vectorcharts.com/
 
