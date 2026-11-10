@@ -1,4 +1,4 @@
-![Vector Charts](/profile/13.png)
+![Vector Charts](/profile/13-rounded.png)
 
 ## Vector Charts
 
